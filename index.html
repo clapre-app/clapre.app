@@ -27,7 +27,10 @@
  {"@type":"WebSite","@id":"https://clapre.app/#site","url":"https://clapre.app/","name":"Clapre","publisher":{"@id":"https://clapre.app/#org"},"inLanguage":["en","ko","ja","de","zh-Hans","es","fr"]},
  {"@type":"SoftwareApplication","name":"ingtype","operatingSystem":"iOS, iPadOS, macOS","applicationCategory":"UtilitiesApplication",
   "description":"Your iPad as a silent Mac keyboard, your iPhone as the trackpad and air mouse for your Mac.",
-  "url":"https://clapre.app/#ingtype","author":{"@id":"https://clapre.app/#org"}}
+  "url":"https://clapre.app/#ingtype","author":{"@id":"https://clapre.app/#org"}},
+ {"@type":"SoftwareApplication","name":"Opentence","operatingSystem":"iOS, iPadOS, macOS","applicationCategory":"EducationApplication",
+  "description":"Tap a word on a web page or PDF to see what it means in that sentence. Meanings come from Apple's on-device model.",
+  "url":"https://clapre.app/#opentence","author":{"@id":"https://clapre.app/#org"}}
 ]}
 </script>
 <meta content="summary_large_image" name="twitter:card"/>
@@ -35,9 +38,9 @@
 <link href="assets/img/favicon-clapre.png?v=31" rel="icon"/>
 <link href="assets/img/clapre-touch-180.png?v=31" rel="apple-touch-icon"/>
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet"/>
-<link href="assets/style.css?v=47" rel="stylesheet"/>
-<script src="assets/i18n.js?v=47"></script>
-<script defer="" src="assets/site.js?v=34"></script>
+<link href="assets/style.css?v=48" rel="stylesheet"/>
+<script src="assets/i18n.js?v=48"></script>
+<script defer="" src="assets/site.js?v=35"></script>
 </head>
 <body>
 <header class="nav">
@@ -46,6 +49,7 @@
 <nav class="tabs" role="tablist">
 <a data-tab="clapre" href="#">Clapre</a>
 <a data-tab="ingtype" href="#ingtype">ingtype</a>
+<a data-tab="opentence" href="#opentence">Opentence</a>
 <a data-i18n="t001" data-tab="support" href="#support">Support</a>
 <a data-i18n="t002" data-tab="privacy" href="#privacy">Privacy</a>
 </nav>
@@ -105,11 +109,16 @@
 <span class="get" data-i18n="t024">Soon</span>
 </div>
 </a>
+<a class="mini-card reveal" data-tab="opentence" href="#opentence">
+<img alt="" height="52" src="assets/img/opentence-icon.png?v=1" width="52"/>
+<div><b>Opentence</b><span data-i18n="t253">Word meanings, in context</span></div>
+<span class="get" data-i18n="t024">Soon</span>
+</a>
 <dl class="facts company-facts reveal">
 <div class="fact"><b>2026</b><span data-i18n="t025">Founded</span></div>
 <div class="fact"><b data-i18n="t026">Seoul</b><span data-i18n="t027">South Korea</span></div>
 <div class="fact"><b>0</b><span data-i18n="t028">Trackers in our apps</span></div>
-<div class="fact"><b>1</b><span data-i18n="t029">Product, done properly</span></div>
+<div class="fact"><b>2</b><span data-i18n="t029">Products, done properly</span></div>
 </dl>
 </div>
 </section>
@@ -313,6 +322,47 @@
 </section>
 </div>
 <!-- ===== Support ===== -->
+<!-- ===== Opentence (12/3 공개, luminous) ===== -->
+<div class="panel ot" hidden="" id="tab-opentence">
+<section class="ot-hero">
+<div class="wrap ot-hero-grid">
+<div>
+<div class="lockup"><img alt="" height="26" src="assets/img/clapre-mark-256.png" width="26"/><span>Clapre</span><i></i><em>PRESENTS</em></div>
+<h1 class="ot-name">Opentence</h1>
+<p class="ot-title" data-i18n="t238">Tap a word.<br/>See what it means here.</p>
+<p class="ot-lede" data-i18n="t239">On a web page or a PDF, tap any word. A yellow card shows the dictionary meaning and what it means in this sentence, in Korean. The word is kept with its sentence.</p>
+<p class="ot-launch" data-i18n="t035">Coming to the App Store · Date to be announced</p>
+</div>
+<img alt="Opentence" class="ot-icon" height="256" src="assets/img/opentence-icon.png?v=1" width="256"/>
+</div>
+</section>
+<section class="ot-split">
+<div class="wrap ot-split-grid">
+<img alt="Opentence reading a biology note on iPad" class="ot-shot" height="1583" loading="lazy" src="assets/img/opentence-reader.webp?v=1" width="1100"/>
+<div>
+<h2 data-i18n="t247">Read. Tap. Keep.</h2>
+<p data-i18n="t248">Made for students who read real English: news, papers, textbooks. No copying, no switching apps.</p>
+</div>
+</div>
+</section>
+<section class="ot-pillars">
+<div class="wrap">
+<div class="ot-pillar"><i class="c1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="3" width="12" height="18" rx="2.5"/><path d="M10 18h4"/></svg></i><b data-i18n="t241">On your device</b><p data-i18n="t242">Meanings come from Apple's on-device model. No server, no account.</p></div>
+<div class="ot-pillar"><i class="c2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h7M15 12h5M4 17h12"/><rect x="10" y="10" width="6" height="4" rx="1"/></svg></i><b data-i18n="t243">In context</b><p data-i18n="t244">Not just the dictionary. What the word means in this sentence.</p></div>
+<div class="ot-pillar"><i class="c3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></i><b data-i18n="t245">Your wordbook</b><p data-i18n="t246">Every word is kept with its sentence, on iPad, iPhone and Mac.</p></div>
+</div>
+</section>
+<section class="ot-tiles">
+<div class="wrap">
+<div class="ot-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5 13 13l-4.5 2.5L11 11z"/></svg><b>Safari</b></div>
+<div class="ot-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l6-6 2 2-6 6H9z"/></svg><b data-i18n="t249">PDF &amp; Apple Pencil</b></div>
+<div class="ot-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 12h4"/></svg><b data-i18n="t250">Wordbook</b></div>
+<div class="ot-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 20h8M3 8h18"/></svg><b data-i18n="t251">Mac menu bar</b></div>
+</div>
+<p class="ot-note" data-i18n="t252">One-time purchase. No ads, no tracking.</p>
+</section>
+</div>
+<!-- ===== 지원 ===== -->
 <div class="panel doc" hidden="" id="tab-support">
 <div class="wrap">
 <h1 data-i18n="t089">Support</h1>
@@ -469,6 +519,7 @@
 <a data-goto="contact" data-i18n="t196" href="#support">Contact Us</a>
 <nav>
 <a data-tab="ingtype" href="#ingtype">ingtype</a>
+<a data-tab="opentence" href="#opentence">Opentence</a>
 <a data-i18n="t197" data-tab="support" href="#support">Support</a>
 <a data-i18n="t198" data-tab="privacy" href="#privacy">Privacy Policy</a>
 <a data-i18n="t207" data-tab="press" href="#press">Press Kit</a>

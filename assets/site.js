@@ -1,7 +1,12 @@
 // 탭(해시로 전환, 새로 고침 없음), 언어(7개), 문의 메일 작성, 스크롤 나타나기.
 (function () {
-  var TABS = ["clapre", "ingtype", "support", "privacy", "press"];
+  var TABS = ["clapre", "ingtype", "opentence", "support", "privacy", "press"];
   var LANGS = ["en", "ko", "ja", "de", "zh-Hans", "es", "fr"];
+  // 12/3 luminous: 12/21(KST)까지 한국어는 내린다. 그 뒤 저절로 다시 나온다.
+  if (Date.now() < Date.parse("2026-12-21T00:00:00+09:00")) {
+    LANGS = LANGS.filter(function (l) { return l !== "ko"; });
+    document.querySelectorAll('.lang-select option[value="ko"]').forEach(function (o) { o.remove(); });
+  }
   var lang = "en";
 
   // ?lang=xx > 저장한 선택 > 기기 언어 > 영어
@@ -47,7 +52,7 @@
   }
 
   function setTitle(tab) {
-    document.title = tab === "clapre" ? "Clapre" : ({ ingtype: "ingtype", support: t("t089", "Support"), privacy: t("t198", "Privacy Policy"), press: t("t207", "Press Kit") })[tab] + " — Clapre";
+    document.title = tab === "clapre" ? "Clapre" : ({ ingtype: "ingtype", opentence: "Opentence", support: t("t089", "Support"), privacy: t("t198", "Privacy Policy"), press: t("t207", "Press Kit") })[tab] + " — Clapre";
   }
 
   function show(tab, targetId) {
