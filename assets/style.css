@@ -496,3 +496,5 @@ footer .legal { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10
 .ot-feat li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--ot-orange); }
 @media (max-width: 1000px) { .ot-feats { grid-template-columns: repeat(2, 1fr); } .ot-feat, .ot-feat:nth-child(4), .ot-feat:nth-child(5) { grid-column: auto; } }
 @media (max-width: 640px) { .ot-feats { grid-template-columns: 1fr; } }
+.ot .ot-wide { background: var(--ot-paper); padding: 0 0 90px; }
+.ot-banner { display: block; width: 100%; height: auto; border-radius: 26px; box-shadow: 0 40px 90px -30px rgba(80,60,0,.45); }
