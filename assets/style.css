@@ -467,7 +467,6 @@ footer .legal { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10
 .ot-pillar b { display: block; font-size: 22px; letter-spacing: -.02em; margin-bottom: 6px; color: var(--ot-ink); }
 .ot-pillar p { color: var(--ot-ink2); margin: 0 auto; max-width: 22em; font-size: 15.5px; }
 .ot .ot-tiles { background: var(--ot-paper); padding: 90px 0 110px; margin-bottom: -120px; }
-.ot-tiles .wrap { display: grid; grid-template-columns: repeat(2, minmax(0, 360px)); justify-content: center; gap: 18px; }
 .ot-tile { display: flex; align-items: center; gap: 18px; padding: 24px 26px; background: #fff; border-radius: 18px; box-shadow: 0 2px 0 rgba(26,24,17,.04), 0 14px 30px -18px rgba(80,60,0,.35); }
 .ot-tile svg { width: 40px; height: 40px; color: #E6B023; flex: none; }
 .ot-tile b { font-size: 20px; letter-spacing: -.02em; color: var(--ot-ink); }
@@ -484,3 +483,16 @@ footer .legal { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10
   .ot-pillars .wrap { grid-template-columns: 1fr; gap: 40px; }
   .ot-tiles .wrap { grid-template-columns: 1fr; }
 }
+.ot-feat-h { text-align: center; color: var(--ot-ink); font-size: clamp(28px, 3.2vw, 44px); letter-spacing: -.03em; margin: 0 0 40px; }
+.ot-feats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+.ot-feat { grid-column: span 2; }
+.ot-feat:nth-child(4) { grid-column: 2 / 4; } .ot-feat:nth-child(5) { grid-column: 4 / 6; }
+.ot-feat { background: #fff; border-radius: 20px; padding: 26px 26px 22px; box-shadow: 0 2px 0 rgba(26,24,17,.04), 0 14px 30px -18px rgba(80,60,0,.35); }
+.ot-feat i { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 12px; background: rgba(247,201,60,.28); color: #C98F0E; margin-bottom: 14px; }
+.ot-feat i svg { width: 26px; height: 26px; }
+.ot-feat b { display: block; font-size: 20px; letter-spacing: -.02em; color: var(--ot-ink); margin-bottom: 10px; }
+.ot-feat ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.ot-feat li { position: relative; padding-left: 16px; color: var(--ot-ink2); font-size: 15px; line-height: 1.5; }
+.ot-feat li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--ot-orange); }
+@media (max-width: 1000px) { .ot-feats { grid-template-columns: repeat(2, 1fr); } .ot-feat, .ot-feat:nth-child(4), .ot-feat:nth-child(5) { grid-column: auto; } }
+@media (max-width: 640px) { .ot-feats { grid-template-columns: 1fr; } }
