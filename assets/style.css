@@ -498,3 +498,4 @@ footer .legal { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10
 @media (max-width: 640px) { .ot-feats { grid-template-columns: 1fr; } }
 .ot .ot-wide { background: var(--ot-paper); padding: 0 0 90px; }
 .ot-banner { display: block; width: 100%; height: auto; border-radius: 26px; box-shadow: 0 40px 90px -30px rgba(80,60,0,.45); }
+.feature-art.ot-art { object-position: center 20%; }
