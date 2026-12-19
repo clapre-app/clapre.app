@@ -26,7 +26,7 @@
   "sameAs":["https://github.com/clapre-app"]},
  {"@type":"WebSite","@id":"https://clapre.app/#site","url":"https://clapre.app/","name":"Clapre","publisher":{"@id":"https://clapre.app/#org"},"inLanguage":["en","ko","ja","de","zh-Hans","es","fr"]},
  {"@type":"SoftwareApplication","name":"ingtype","operatingSystem":"iOS, iPadOS, macOS","applicationCategory":"UtilitiesApplication",
-  "description":"Your iPad as a silent Mac keyboard, your iPhone as the trackpad and air mouse for your Mac.",
+  "description":"Your iPad as a silent Mac keyboard and a touch screen for your Mac (Handheld Mac), your iPhone as the trackpad and air mouse.",
   "url":"https://clapre.app/#ingtype","author":{"@id":"https://clapre.app/#org"}},
  {"@type":"SoftwareApplication","name":"Opentence","operatingSystem":"iOS, iPadOS, macOS","applicationCategory":"EducationApplication",
   "description":"Tap a word on a web page or PDF to see what it means in that sentence. Meanings come from Apple's on-device model.",
@@ -138,16 +138,14 @@
 <div class="wrap">
 <img alt="ingtype" class="app-icon reveal" data-cookie="" height="88" src="assets/img/icon-256.png?v=32" width="88"/>
 <div class="lockup reveal"><img alt="" height="26" src="assets/img/clapre-mark-256.png" width="26"/><span>Clapre</span><i></i><em>PRESENTS</em></div>
-<h1 class="reveal" data-i18n="t030">
-        Your iPad. A Magic Keyboard.
-      </h1>
+<h1 class="reveal" data-i18n="t030">A full keyboard<br/>on your desk.</h1>
 <p class="lede reveal" data-i18n="t031">
         Lay it flat and type with ten fingers. Completely silent. Your iPhone becomes the trackpad.
       </p>
 <div class="cta reveal">
 <a aria-label="App Store" class="btn btn-primary" data-goto="price" href="#ingtype">
 <svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M16.37 12.6c-.02-2.3 1.88-3.41 1.97-3.46-1.07-1.57-2.74-1.79-3.33-1.81-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.24-.02 2.03-1.13 2.79-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.46-3.69zM14.07 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"></path></svg>
-<span data-i18n="t032">App Store</span><span class="soon" data-i18n="t033">Soon</span>
+<span data-i18n="t032">App Store</span><span class="soon" data-i18n="t277">In Review</span>
 </a>
 <a class="btn btn-ghost" data-goto="start" data-i18n="t034" href="#support">Get the Mac app (free)</a>
 </div>
@@ -183,9 +181,26 @@
 <div class="ipad reveal"><img alt="" height="1200" loading="lazy" data-l10n-img="hangul" src="assets/img/hangul-en.webp" width="1600"/></div>
 </div>
 </section>
-<!-- 작은 창 -->
+<!-- Handheld Mac (12/19 개편: 핵심 기능으로 올림) -->
 <section>
 <div class="wrap feature flip">
+<div class="feature-copy reveal">
+<div class="kicker">Handheld Mac</div>
+<h2 data-i18n="t282">Touch your Mac,<br/>right on the iPad.</h2>
+<p class="section-lede" data-i18n="t226">Your whole Mac screen on the iPad, controlled with your fingers. Tap, drag, scroll and pinch, right on the glass.</p>
+<ul>
+<li><span data-i18n="t279"><b>Tap, drag, scroll</b> like a touch screen</span></li>
+<li><span data-i18n="t280"><b>Pinch</b> to zoom</span></li>
+<li><span data-i18n="t281"><b>Three-finger gestures</b>, just like the trackpad</span></li>
+</ul>
+<p class="next-note" data-i18n="t227">Included in ingtype. No subscription.</p>
+</div>
+<div class="ipad reveal"><img alt="" height="1112" loading="lazy" data-l10n-img="handheld" src="assets/img/handheld-en.webp" width="1600"/></div>
+</div>
+</section>
+<!-- 작은 창 -->
+<section>
+<div class="wrap feature">
 <div class="feature-copy reveal">
 <div class="kicker" data-i18n="t048">Mini window</div>
 <h2 data-i18n="t049">
@@ -200,7 +215,7 @@
 </section>
 <!-- Picture Custom -->
 <section>
-<div class="wrap feature">
+<div class="wrap feature flip">
 <div class="feature-copy reveal">
 <div class="kicker" data-i18n="t051">Themes</div>
 <h2 data-i18n="t052">Five keyboards.<br/>Your desk is one.</h2>
@@ -214,7 +229,7 @@
 </section>
 <!-- 아이폰 -->
 <section>
-<div class="wrap feature flip">
+<div class="wrap feature">
 <div class="feature-copy reveal">
 <div class="kicker" data-i18n="t055">iPhone</div>
 <h2 data-i18n="t056">
@@ -236,7 +251,7 @@
 </section>
 <!-- 펫 -->
 <section>
-<div class="wrap feature">
+<div class="wrap feature flip">
 <div class="feature-copy reveal">
 <div class="kicker" data-i18n="t060">Pets</div>
 <h2 data-i18n="t061">
@@ -260,6 +275,7 @@
 </div>
 <div aria-label="App Store screenshots" class="gallery reveal" tabindex="0">
 <img alt="" class="pad" height="825" loading="lazy" data-poster="ipad-13-01-keyboard" src="assets/img/posters/en/ipad-13-01-keyboard.webp" width="1100"/>
+<img alt="" class="pad" height="825" loading="lazy" data-poster="ipad-13-01b-handheld" src="assets/img/posters/en/ipad-13-01b-handheld.webp" width="1100"/>
 <img alt="" class="ph" height="1130" loading="lazy" data-poster="iphone-69-01-trackpad" src="assets/img/posters/en/iphone-69-01-trackpad.webp" width="520"/>
 <img alt="" class="ph" height="1130" loading="lazy" data-poster="iphone-69-01b-airmouse" src="assets/img/posters/en/iphone-69-01b-airmouse.webp" width="520"/>
 <img alt="" class="pad" height="825" loading="lazy" data-poster="ipad-13-02-hangul" src="assets/img/posters/en/ipad-13-02-hangul.webp" width="1100"/>
@@ -268,6 +284,7 @@
 <img alt="" class="pad" height="825" loading="lazy" data-poster="ipad-13-04-picture" src="assets/img/posters/en/ipad-13-04-picture.webp" width="1100"/>
 <img alt="" class="ph" height="1130" loading="lazy" data-poster="iphone-69-03-picture" src="assets/img/posters/en/iphone-69-03-picture.webp" width="520"/>
 <img alt="" class="pad" height="825" loading="lazy" data-poster="ipad-13-05-pets" src="assets/img/posters/en/ipad-13-05-pets.webp" width="1100"/>
+<img alt="" class="pad" height="825" loading="lazy" data-poster="ipad-13-06-themes" src="assets/img/posters/en/ipad-13-06-themes.webp" width="1100"/>
 <img alt="" class="ph" height="1130" loading="lazy" data-poster="iphone-69-04-pairing" src="assets/img/posters/en/iphone-69-04-pairing.webp" width="520"/>
 <img alt="" class="pad" height="825" loading="lazy" data-poster="ipad-13-07-private" src="assets/img/posters/en/ipad-13-07-private.webp" width="1100"/>
 </div>
@@ -305,17 +322,6 @@
 </div>
 </section>
 <!-- 가격 -->
-<!-- Handheld Mac (1.0 포함) -->
-<section class="next-up">
-<div class="wrap">
-<div class="next-card reveal">
-<span class="dev-pill"><i></i><span data-i18n="t224">New</span></span>
-<h2 data-i18n="t225">Handheld Mac.</h2>
-<p class="section-lede" data-i18n="t226">Your whole Mac screen on the iPad, controlled with your fingers. Tap, drag, scroll and pinch, right on the glass.</p>
-<p class="next-note" data-i18n="t227">Included in ingtype. No subscription.</p>
-</div>
-</div>
-</section>
 <section class="price" id="price">
 <div class="wrap reveal">
 <div class="kicker" data-i18n="t085">Price</div>
@@ -470,7 +476,7 @@
 <h2 data-i18n="t214">Fact Sheet</h2>
 <table>
 <tr><th data-i18n="t215">Developer</th><td data-i18n="t216">Clapre, Seoul, South Korea</td></tr>
-<tr><th data-i18n="t217">Release</th><td data-i18n="t218">To be announced</td></tr>
+<tr><th data-i18n="t217">Release</th><td data-i18n="t278">In App Store review · Date to be announced</td></tr>
 <tr><th data-i18n="t219">Platforms</th><td data-i18n="t220">iPad and iPhone (iOS 17+), free Mac app (macOS 14+)</td></tr>
 <tr><th data-i18n="t221">Price</th><td data-i18n="t222">One-time purchase. No subscription, no in-app purchases.</td></tr>
 <tr><th data-i18n="t223">Contact</th><td><a href="mailto:contact@clapre.app">contact@clapre.app</a></td></tr>
