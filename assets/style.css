@@ -324,7 +324,6 @@ footer .legal { margin-top: 18px; font-size: 12.5px; color: var(--ink-3); opacit
 .feature-bar b { font-size: 18px; } .feature-bar div span { color: var(--ink-3); font-size: 14px; }
 .name-only, .name-only:hover { transform: none; }
 .name-art { position: relative; overflow: hidden; display: grid; place-items: center; aspect-ratio: 1600 / 520; background: radial-gradient(120% 90% at 50% 0%, #161a33 0%, #0b0d1a 70%); }
-.name-art::before { content: ""; position: absolute; inset: -12px; background: url(asttto-sky.svg) center / cover no-repeat; opacity: .22; filter: blur(2.5px); }
 .name-art span { position: relative; text-shadow: 0 0 28px rgba(11,13,26,.9); font-weight: 700; font-size: clamp(44px, 10vw, 112px); letter-spacing: .14em; color: rgba(244,239,227,.92); }
 .foot-soon { color: var(--ink-3); opacity: .7; }
 .feature-bar .get { margin-left: auto; background: rgba(255,255,255,.12); color: var(--ink); font-weight: 700; font-size: 14px; padding: 8px 18px; border-radius: 999px; }
