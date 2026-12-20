@@ -542,3 +542,38 @@ footer .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; g
   .cards, .steps, .ot-feats, .ot-pillars .wrap { grid-template-columns: 1fr; gap: 32px 0; }
   .facts { gap: 24px 20px; }
 }
+
+/* ---------- 12/20 왼쪽 제목 + 오른쪽 표(줄) 구성 ---------- */
+.split { display: grid; grid-template-columns: minmax(220px, 30%) 1fr; gap: 0 56px; align-items: start; }
+.split > .split-head h2, .split > h2 { margin: 0 0 16px; max-width: none; }
+.split .section-lede { margin: 0; }
+.split .cards, .split .steps, .split .ot-feats { display: block; margin: 0; border-top: 2px solid var(--ink); }
+.split .card, .split .step { display: grid; grid-template-columns: 64px minmax(150px, 34%) 1fr; gap: 0 20px; align-items: baseline; padding: 30px 0; border: 0; border-bottom: 1px solid var(--line); }
+.split .card { grid-template-columns: minmax(150px, 34%) 1fr; }
+.split .card b, .split .step b { font-size: 21px; margin: 0; }
+.split .card p, .split .step p { font-size: 16.5px; line-height: 1.65; }
+.split .step::before { margin: 0; font-size: 30px; font-weight: 300; letter-spacing: 0; color: var(--amber); }
+.privacy-band.split { padding: clamp(56px, 7vw, 96px) 0; }
+
+.split .ot-feats { border-top-color: var(--ot-ink); }
+.split .ot-feat, .split .ot-feat:nth-child(4), .split .ot-feat:nth-child(5) { display: grid; grid-template-columns: minmax(130px, 26%) 1fr; gap: 0 20px; align-items: baseline; padding: 28px 0; border: 0; border-bottom: 1px solid rgba(26,24,17,.14); }
+.split .ot-feat b { font-size: 21px; margin: 0; }
+.split .ot-feat ul { gap: 8px; }
+.split .ot-feat li { padding: 0; border: 0; font-size: 16.5px; line-height: 1.6; }
+.split .ot-note { grid-column: 2; margin-top: 24px; padding: 0; border: 0; }
+
+.ot-pillar { border-top: 3px solid var(--ot-red); padding-top: 26px; }
+.ot-pillar:nth-child(2) { border-top-color: var(--ot-orange); }
+.ot-pillar:nth-child(3) { border-top-color: var(--ot-yellow); }
+.ot-pillar b { font-size: 24px; margin-bottom: 10px; }
+.ot-pillar p { font-size: 16.5px; max-width: none; }
+
+.hero.company .company-facts { margin-top: 72px; }
+.hero.company .fact b { font-size: clamp(28px, 3vw, 40px); }
+.fact { padding-top: 24px; }
+@media (max-width: 880px) {
+  .split { grid-template-columns: 1fr; gap: 28px 0; }
+  .split .card, .split .step, .split .ot-feat, .split .ot-feat:nth-child(4), .split .ot-feat:nth-child(5) { grid-template-columns: 1fr; gap: 8px 0; padding: 24px 0; }
+  .split .ot-note { grid-column: 1; }
+  .hero.company .company-facts { margin-top: 44px; }
+}
