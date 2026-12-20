@@ -613,7 +613,6 @@ footer .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; g
 .ut-grid figure { margin: 0; }
 .ut-grid img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--ut-line); }
 .ut-grid figcaption { margin-top: 12px; font-size: 15px; font-weight: 600; color: var(--ut-ink); }
-.ut-art { aspect-ratio: 2 / 1; object-position: center; }
 @media (max-width: 880px) {
   .ut .ut-hero { padding: 64px 0 56px; }
   .ut-hero-grid { grid-template-columns: 1fr; gap: 28px; }

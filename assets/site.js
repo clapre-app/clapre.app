@@ -40,7 +40,7 @@
     });
     document.querySelectorAll("img[data-l10n-img]").forEach(function (el) { el.src = imgName(el.getAttribute("data-l10n-img")); });
     document.querySelectorAll(".theme-pill[data-l10n-img]").forEach(function (el) { el.setAttribute("data-img", imgName(el.getAttribute("data-l10n-img"))); });
-    document.querySelectorAll("img[data-l10n-ut]").forEach(function (el) { el.src = "assets/img/utilitruth-banner-" + (l === "ko" ? "ko" : "en") + ".webp?v=3"; });
+    document.querySelectorAll("img[data-l10n-ut]").forEach(function (el) { el.src = "assets/img/utilitruth-banner-" + (l === "ko" ? "ko" : "en") + ".webp?v=4"; });
     document.querySelectorAll("img[data-l10n-banner]").forEach(function (el) { el.src = "assets/img/featured-banner-" + l + ".webp"; });
     document.querySelectorAll("img[data-poster]").forEach(function (el) { el.src = "assets/img/posters/" + l + "/" + el.getAttribute("data-poster") + ".webp"; });
     var sel = document.querySelector(".lang-select"); if (sel) sel.value = l;
