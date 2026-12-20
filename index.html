@@ -5,8 +5,8 @@
 <meta charset="utf-8"/>
 <meta name="naver-site-verification" content="bcc6d2ec3158d69383151e43bfc03bdb45a6d394" />
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
-<title>Clapre · ingtype &amp; Opentence</title>
-<meta content="Clapre makes ingtype and Opentence: quiet, private apps for your Apple devices." name="description"/>
+<title>Clapre · ingtype, Opentence &amp; Utilitruth</title>
+<meta content="Clapre makes ingtype, Opentence and Utilitruth: quiet, private apps for your Apple devices." name="description"/>
 <meta content="Clapre" property="og:title"/>
 <meta content="Clapre" property="og:site_name"/>
 <meta content="ingtype by Clapre: iPad as a silent Mac keyboard, iPhone as a trackpad." property="og:description"/>
@@ -28,6 +28,9 @@
  {"@type":"SoftwareApplication","name":"ingtype","operatingSystem":"iOS, iPadOS, macOS","applicationCategory":"UtilitiesApplication",
   "description":"Your iPad as a silent Mac keyboard and a touch screen for your Mac (Handheld Mac), your iPhone as the trackpad and air mouse.",
   "url":"https://clapre.app/#ingtype","author":{"@id":"https://clapre.app/#org"}},
+ {"@type":"SoftwareApplication","name":"Utilitruth","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication",
+  "description":"Drop a file and pick a format. Converts documents and photos on your Mac. Free.",
+  "url":"https://clapre.app/#utilitruth","author":{"@id":"https://clapre.app/#org"}},
  {"@type":"SoftwareApplication","name":"Opentence","operatingSystem":"iOS, iPadOS, macOS","applicationCategory":"EducationApplication",
   "description":"Tap a word on a web page or PDF to see what it means in that sentence. Meanings come from Apple's on-device model.",
   "url":"https://clapre.app/#opentence","author":{"@id":"https://clapre.app/#org"}}
@@ -38,9 +41,9 @@
 <link href="assets/img/favicon-clapre.png?v=31" rel="icon"/>
 <link href="assets/img/clapre-touch-180.png?v=31" rel="apple-touch-icon"/>
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet"/>
-<link href="assets/style.css?v=62" rel="stylesheet"/>
-<script src="assets/i18n.js?v=51"></script>
-<script defer="" src="assets/site.js?v=36"></script>
+<link href="assets/style.css?v=63" rel="stylesheet"/>
+<script src="assets/i18n.js?v=52"></script>
+<script defer="" src="assets/site.js?v=37"></script>
 </head>
 <body>
 <header class="nav">
@@ -50,6 +53,7 @@
 <a data-tab="clapre" href="#">Clapre</a>
 <a data-tab="ingtype" href="#ingtype">ingtype</a>
 <a data-tab="opentence" href="#opentence">Opentence</a>
+<a data-tab="utilitruth" href="#utilitruth">Utilitruth</a>
 <a data-i18n="t001" data-tab="support" href="#support">Support</a>
 <a data-i18n="t002" data-tab="privacy" href="#privacy">Privacy</a>
 </nav>
@@ -107,6 +111,14 @@
 <div class="feature-bar">
 <img alt="" height="64" src="assets/img/opentence-icon.png?v=1" width="64"/>
 <div><b>Opentence</b><span data-i18n="t253">Word meanings, in context</span></div>
+<span class="get" data-i18n="t024">Soon</span>
+</div>
+</a>
+<a class="feature-card reveal" data-tab="utilitruth" href="#utilitruth">
+<img alt="Utilitruth" class="feature-art ut-art" data-l10n-ut="" height="800" loading="lazy" src="assets/img/utilitruth-banner-en.webp?v=1" width="1600"/>
+<div class="feature-bar">
+<img alt="" height="64" src="assets/img/utilitruth-icon.png?v=1" width="64"/>
+<div><b>Utilitruth</b><span data-i18n="t300">Beyond the file extension.</span></div>
 <span class="get" data-i18n="t024">Soon</span>
 </div>
 </a>
@@ -359,6 +371,55 @@
 </div>
 </section>
 </div>
+<!-- ===== Utilitruth ===== -->
+<div class="panel ut" hidden="" id="tab-utilitruth">
+<section class="ut-hero">
+<div class="wrap ut-hero-grid">
+<div>
+<div class="lockup"><img alt="" height="26" src="assets/img/clapre-mark-256.png" width="26"/><span>Clapre</span><i></i><em>PRESENTS</em></div>
+<h1 class="ut-name">Utilitruth</h1>
+<p class="ut-title" data-i18n="t300">Beyond the file extension.</p>
+<p class="ut-lede" data-i18n="t301">Drop a file and pick a format. Documents, photos and crops are converted on your Mac. Free.</p>
+<p class="ut-launch" data-i18n="t302">Free for Mac · Coming soon</p>
+</div>
+<img alt="Utilitruth" class="ut-icon" height="256" src="assets/img/utilitruth-icon.png?v=1" width="256"/>
+</div>
+</section>
+<section class="ut-wide">
+<div class="wrap"><img alt="Dropping a document onto Utilitruth" class="ut-shot" height="874" src="assets/img/utilitruth-drop.webp?v=1" width="1600"/></div>
+</section>
+<section class="ut-pillars">
+<div class="wrap">
+<div class="ut-pillar"><b data-i18n="t303">Free</b><p data-i18n="t304">No ads, no subscription, no in-app purchases, no limits.</p></div>
+<div class="ut-pillar"><b data-i18n="t305">On your Mac</b><p data-i18n="t306">Files are converted on your Mac. There is no server and no account.</p></div>
+<div class="ut-pillar"><b data-i18n="t307">One line</b><p data-i18n="t308">Every change is reported in one line, like 2.0 MB → 487 KB.</p></div>
+</div>
+</section>
+<section class="ut-real">
+<div class="wrap">
+<h2 class="ut-feat-h" data-i18n="t324">Same document, two apps.</h2>
+<figure><img alt="" height="847" loading="lazy" src="assets/img/utilitruth-real.webp?v=1" width="2000"/><figcaption data-i18n="t321">The HWPX file in Hancom Office Viewer, and the converted DOCX in Microsoft Word.</figcaption></figure>
+</div>
+</section>
+<section class="ut-feats">
+<div class="wrap split">
+<h2 class="ut-feat-h" data-i18n="t309">Features</h2>
+<div class="ut-rows">
+<div class="ut-row"><b data-i18n="t310">Documents</b><ul><li data-i18n="t311">12 formats, both ways: Word, HWPX, PDF, Excel, PowerPoint, EPUB, TXT, Markdown, HTML, RTF, ODT, CSV</li><li data-i18n="t312">Equations, tables, images and page setup are kept.</li><li data-i18n="t313">Opens legacy HWP and DOC files.</li></ul></div>
+<div class="ut-row"><b data-i18n="t314">Photos</b><ul><li data-i18n="t315">Convert between JPG, PNG, HEIC, TIFF, GIF and PDF.</li><li data-i18n="t316">Fit a photo under a size limit.</li></ul></div>
+<div class="ut-row"><b data-i18n="t317">Crop</b><ul><li data-i18n="t318">Type a ratio and crop to it.</li></ul></div>
+<div class="ut-row"><b>Windowios</b><ul><li data-i18n="t319">Send files to and from a Windows PC on the same network.</li><li data-i18n="t320">Windows only needs a browser.</li></ul></div>
+</div>
+</div>
+</section>
+<section class="ut-gallery">
+<div class="wrap ut-grid">
+<figure><img alt="" height="875" loading="lazy" src="assets/img/utilitruth-photo.webp?v=1" width="1600"/><figcaption data-i18n="t322">Photo size</figcaption></figure>
+<figure><img alt="" height="874" loading="lazy" src="assets/img/utilitruth-ratio.webp?v=1" width="1600"/><figcaption data-i18n="t323">Crop to a ratio</figcaption></figure>
+<figure><img alt="" height="874" loading="lazy" src="assets/img/utilitruth-windowios.webp?v=1" width="1600"/><figcaption>Windowios</figcaption></figure>
+</div>
+</section>
+</div>
 <!-- ===== 지원 ===== -->
 <div class="panel doc" hidden="" id="tab-support">
 <div class="wrap">
@@ -513,7 +574,7 @@
 <footer>
 <div class="wrap foot-grid">
 <div class="foot-brand"><img alt="" height="40" src="assets/img/clapre-mark-256.png" width="40"/><b>Clapre</b><span data-i18n="t004"><i></i>Independent software studio · Seoul</span></div>
-<div class="foot-col"><b data-i18n="t021">Products</b><a data-tab="ingtype" href="#ingtype">ingtype</a><a data-tab="opentence" href="#opentence">Opentence</a></div>
+<div class="foot-col"><b data-i18n="t021">Products</b><a data-tab="ingtype" href="#ingtype">ingtype</a><a data-tab="opentence" href="#opentence">Opentence</a><a data-tab="utilitruth" href="#utilitruth">Utilitruth</a></div>
 <div class="foot-col"><b data-i18n="t276">Company</b><a data-i18n="t197" data-tab="support" href="#support">Support</a><a data-i18n="t198" data-tab="privacy" href="#privacy">Privacy Policy</a><a data-i18n="t207" data-tab="press" href="#press">Press Kit</a></div>
 <div class="foot-col"><b data-i18n="t003">Contact</b><a href="mailto:contact@clapre.app">contact@clapre.app</a><a class="foot-btn" data-goto="contact" data-i18n="t196" href="#support">Contact Us</a></div>
 </div>

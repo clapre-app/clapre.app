@@ -1,6 +1,6 @@
 // 탭(해시로 전환, 새로 고침 없음), 언어(7개), 문의 메일 작성, 스크롤 나타나기.
 (function () {
-  var TABS = ["clapre", "ingtype", "opentence", "support", "privacy", "press"];
+  var TABS = ["clapre", "ingtype", "opentence", "utilitruth", "support", "privacy", "press"];
   var LANGS = ["en", "ko", "ja", "de", "zh-Hans", "es", "fr"];
   // 한국어: 12/20 luminous가 문장을 다시 쓰고 다시 열었다(12/3부터 내려 두었던 것).
   var lang = "en";
@@ -40,6 +40,7 @@
     });
     document.querySelectorAll("img[data-l10n-img]").forEach(function (el) { el.src = imgName(el.getAttribute("data-l10n-img")); });
     document.querySelectorAll(".theme-pill[data-l10n-img]").forEach(function (el) { el.setAttribute("data-img", imgName(el.getAttribute("data-l10n-img"))); });
+    document.querySelectorAll("img[data-l10n-ut]").forEach(function (el) { el.src = "assets/img/utilitruth-banner-" + (l === "ko" ? "ko" : "en") + ".webp?v=1"; });
     document.querySelectorAll("img[data-l10n-banner]").forEach(function (el) { el.src = "assets/img/featured-banner-" + l + ".webp"; });
     document.querySelectorAll("img[data-poster]").forEach(function (el) { el.src = "assets/img/posters/" + l + "/" + el.getAttribute("data-poster") + ".webp"; });
     var sel = document.querySelector(".lang-select"); if (sel) sel.value = l;
@@ -48,7 +49,7 @@
   }
 
   function setTitle(tab) {
-    document.title = tab === "clapre" ? "Clapre" : ({ ingtype: "ingtype", opentence: "Opentence", support: t("t089", "Support"), privacy: t("t198", "Privacy Policy"), press: t("t207", "Press Kit") })[tab] + " — Clapre";
+    document.title = tab === "clapre" ? "Clapre" : ({ ingtype: "ingtype", opentence: "Opentence", utilitruth: "Utilitruth", support: t("t089", "Support"), privacy: t("t198", "Privacy Policy"), press: t("t207", "Press Kit") })[tab] + " — Clapre";
   }
 
   function show(tab, targetId) {

@@ -582,3 +582,50 @@ footer .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; g
 .price-body { border-top: 2px solid var(--ink); padding-top: 30px; }
 .price-body .section-lede { max-width: none; font-size: 16.5px; line-height: 1.65; }
 .price-body .cta { justify-content: flex-start; margin-top: 28px; }
+
+/* ---------- Utilitruth: 밝은 은회색 바탕, 초록 ---------- */
+.ut { --ut-bg: #ECEEF2; --ut-paper: #F7F8FA; --ut-ink: #16181D; --ut-ink2: rgba(22,24,29,.66); --ut-green: #2F8A57; --ut-line: rgba(22,24,29,.14); color: var(--ut-ink); background: var(--ut-paper); }
+.ut section { padding: 0; }
+.ut .ut-hero { background: var(--ut-bg); padding: 96px 0 88px; }
+.ut-hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 56px; align-items: center; }
+.ut .lockup { margin-left: 0; } .ut .lockup span { color: var(--ut-ink); } .ut .lockup em { color: var(--ut-green); } .ut .lockup i { background: rgba(22,24,29,.2); }
+.ut-name { font-size: clamp(40px, 6vw, 72px); font-weight: 700; letter-spacing: -.04em; margin: 6px 0 4px; color: var(--ut-ink); background: none; -webkit-text-fill-color: currentColor; }
+.ut-title { font-size: clamp(24px, 3vw, 36px); font-weight: 700; letter-spacing: -.02em; line-height: 1.25; margin: 0 0 18px; }
+.ut-lede { max-width: 34em; font-size: clamp(16px, 1.5vw, 19px); color: var(--ut-ink2); margin: 0 0 22px; }
+.ut-launch { font-size: 15px; font-weight: 600; color: var(--ut-green); margin: 0; }
+.ut-icon { width: 200px; height: 200px; }
+.ut .ut-wide { background: linear-gradient(var(--ut-bg) 50%, var(--ut-paper) 50%); }
+.ut-shot { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--ut-line); }
+.ut .ut-pillars { padding: 88px 0 0; }
+.ut-pillars .wrap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 40px; }
+.ut-pillar { border-top: 3px solid var(--ut-green); padding-top: 26px; }
+.ut-pillar b { display: block; font-size: 24px; font-weight: 600; letter-spacing: -.02em; margin-bottom: 10px; }
+.ut-pillar p { margin: 0; color: var(--ut-ink2); font-size: 16.5px; }
+.ut .ut-feats { padding: 104px 0 0; }
+.ut-feat-h { color: var(--ut-ink); background: none; -webkit-text-fill-color: currentColor; }
+.ut-rows { border-top: 2px solid var(--ut-ink); }
+.ut-row { display: grid; grid-template-columns: minmax(130px, 26%) 1fr; gap: 0 20px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid var(--ut-line); }
+.ut-row b { font-size: 21px; font-weight: 600; letter-spacing: -.02em; }
+.ut-row ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.ut-row li { color: var(--ut-ink2); font-size: 16.5px; line-height: 1.6; }
+.ut .ut-gallery { padding: 88px 0 120px; margin-bottom: -120px; }
+.ut-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 32px; }
+.ut-grid figure { margin: 0; }
+.ut-grid img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--ut-line); }
+.ut-grid figcaption { margin-top: 12px; font-size: 15px; font-weight: 600; color: var(--ut-ink); }
+.ut-art { aspect-ratio: 2 / 1; object-position: center; }
+@media (max-width: 880px) {
+  .ut .ut-hero { padding: 64px 0 56px; }
+  .ut-hero-grid { grid-template-columns: 1fr; gap: 28px; }
+  .ut-icon { width: 112px; height: 112px; order: -1; }
+  .ut-pillars .wrap { grid-template-columns: 1fr; gap: 32px 0; }
+  .ut-row { grid-template-columns: 1fr; gap: 8px 0; padding: 24px 0; }
+  .ut-grid { grid-template-columns: 1fr; }
+}
+.ut .ut-real { padding: 104px 0 0; }
+.ut-real h2 { margin: 0 0 28px; }
+.ut-real figure { margin: 0; }
+.ut-real img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--ut-line); }
+.ut-real figcaption { margin-top: 14px; font-size: 15px; color: var(--ut-ink2); }
+.ut-grid { grid-template-columns: repeat(3, 1fr); gap: 32px 24px; }
+@media (max-width: 880px) { .ut-grid { grid-template-columns: 1fr; } }
