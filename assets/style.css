@@ -633,3 +633,10 @@ footer .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; g
 .ot-shot, .ot-device { border-radius: 0; box-shadow: none; filter: drop-shadow(0 34px 44px rgba(80,60,0,.30)); }
 .ot-shot { max-height: 680px; }
 .ot-device { width: min(100%, 980px); margin: 0 auto; }
+
+/* 12/21 Opentence Mac 장면(실제 캡처): 글 왼쪽, 창 오른쪽 */
+.ot .ot-mac { padding: 0 0 110px; }
+.ot .ot-mac::before { content: none; }
+.ot-mac .ot-split-grid { grid-template-columns: minmax(240px, 34%) 1fr; }
+.ot-mac .ot-device { width: 100%; height: auto; }
+@media (max-width: 860px) { .ot-mac .ot-split-grid { grid-template-columns: 1fr; } }
