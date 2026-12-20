@@ -514,3 +514,31 @@ footer .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; g
 .foot-col a { color: var(--ink-3); } .foot-col a:hover { color: var(--ink); }
 .foot-btn { margin-top: 6px; padding: 9px 16px; border-radius: 999px; background: rgba(255,255,255,.1); color: var(--ink) !important; font-weight: 600; }
 @media (max-width: 880px) { footer .foot-grid { grid-template-columns: 1fr 1fr; } .foot-brand { grid-column: 1 / -1; } }
+
+/* ---------- 12/20 상자·배지·아이콘 칸을 걷고 가는 줄로 ---------- */
+.facts, .facts.company-facts { gap: 0 32px; background: none; border: 0; border-radius: 0; overflow: visible; }
+.fact { text-align: left; background: none; padding: 20px 0 0; border-top: 1px solid var(--line); border-radius: 0; }
+.fact b { font-weight: 600; }
+.privacy-band { border-radius: 0; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: none; padding: clamp(48px, 7vw, 88px) 0; }
+.cards, .steps { gap: 0 40px; margin-top: 48px; }
+.card, .step { padding: 22px 0 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: none; }
+.card b, .step b { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+.step::before { content: counter(s, decimal-leading-zero); display: block; width: auto; height: auto; margin-bottom: 28px; border-radius: 0; background: none; color: var(--ink-3); font-size: 14px; font-weight: 500; letter-spacing: .04em; }
+.ot-pillars .wrap { gap: 0 40px; text-align: left; }
+.ot-pillar { padding-top: 22px; border-top: 1px solid rgba(26,24,17,.18); }
+.ot-pillar i { display: none; }
+.ot-pillar b { font-size: 20px; font-weight: 600; }
+.ot-pillar p { margin: 0; }
+.ot-feat-h { text-align: left; }
+.ot-feats { grid-template-columns: repeat(3, 1fr); gap: 48px 40px; }
+.ot-feat, .ot-feat:nth-child(4), .ot-feat:nth-child(5) { grid-column: auto; background: none; border-radius: 0; box-shadow: none; padding: 22px 0 0; border-top: 1px solid rgba(26,24,17,.18); }
+.ot-feat i { display: none; }
+.ot-feat b { font-weight: 600; margin-bottom: 14px; }
+.ot-feat ul { gap: 0; }
+.ot-feat li { padding: 10px 0; border-top: 1px solid rgba(26,24,17,.08); }
+.ot-feat li::before { display: none; }
+.ot-note { text-align: left; margin-top: 56px; padding-top: 22px; border-top: 1px solid rgba(26,24,17,.18); }
+@media (max-width: 880px) {
+  .cards, .steps, .ot-feats, .ot-pillars .wrap { grid-template-columns: 1fr; gap: 32px 0; }
+  .facts { gap: 24px 20px; }
+}
