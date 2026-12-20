@@ -86,7 +86,7 @@ html[data-lang="en"] [lang="ko"]:not(html) { display: none !important; }
 .eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 12px var(--amber); }
 h1 {
   margin: 26px auto 18px; max-width: 14ch;
-  font-size: clamp(42px, 7.2vw, 88px); line-height: 1.04; letter-spacing: -0.045em; font-weight: 800;
+  font-size: clamp(36px, 5.6vw, 68px); line-height: 1.12; letter-spacing: -0.03em; font-weight: 700;
   background: linear-gradient(180deg, #fff 30%, rgba(255,255,255,0.62));
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
@@ -121,7 +121,7 @@ html[data-lang="en"] h1 { max-width: 16ch; }
 /* ---------- 기능 섹션 ---------- */
 section { padding: 120px 0 0; }
 .kicker { color: var(--amber); font-weight: 700; font-size: 14px; letter-spacing: 0.02em; }
-h2 { margin: 10px 0 16px; font-size: clamp(32px, 4.4vw, 54px); line-height: 1.08; letter-spacing: -0.04em; font-weight: 800; }
+h2 { margin: 10px 0 16px; font-size: clamp(28px, 3.6vw, 44px); line-height: 1.2; letter-spacing: -0.025em; font-weight: 700; }
 .section-lede { color: var(--ink-2); max-width: 32em; font-size: 18px; }
 
 .feature { display: grid; grid-template-columns: 1fr 1.25fr; gap: 64px; align-items: center; }
@@ -170,11 +170,11 @@ h2 { margin: 10px 0 16px; font-size: clamp(32px, 4.4vw, 54px); line-height: 1.08
 
 /* ---------- 가격 ---------- */
 .price { text-align: center; padding-bottom: 40px; }
-.price .amount { font-size: clamp(54px, 8vw, 96px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; margin: 18px 0 26px; }
+.price .amount { font-size: clamp(46px, 6.4vw, 76px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; margin: 18px 0 26px; }
 /* 한글 큰 글자는 자간을 덜 붙인다(11/5: '한 번 구매'가 붙어 보임) */
 html[lang="ko"] .price .amount { letter-spacing: 0.03em; word-spacing: 0.12em; }
-html[lang="ko"] h1 { letter-spacing: -0.03em; }
-html[lang="ko"] h2 { letter-spacing: -0.025em; }
+html[lang="ko"] h1 { letter-spacing: -0.02em; font-weight: 700; }
+html[lang="ko"] h2 { letter-spacing: -0.02em; font-weight: 700; }
 .price .amount small { font-size: 0.32em; color: var(--ink-3); letter-spacing: -0.01em; font-weight: 600; margin-left: 6px; }
 
 /* ---------- 문서 페이지(지원·개인정보) ---------- */
