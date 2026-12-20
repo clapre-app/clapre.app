@@ -628,3 +628,8 @@ footer .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; g
 .ut-real figcaption { margin-top: 14px; font-size: 15px; color: var(--ut-ink2); }
 .ut-grid { grid-template-columns: repeat(3, 1fr); gap: 32px 24px; }
 @media (max-width: 880px) { .ut-grid { grid-template-columns: 1fr; } }
+
+/* 12/21 Opentence 그림을 실제 기기 캡처로: 기기 틀이 있는 그림은 네모 그림자 대신 모양을 따르는 그림자 */
+.ot-shot, .ot-device { border-radius: 0; box-shadow: none; filter: drop-shadow(0 34px 44px rgba(80,60,0,.30)); }
+.ot-shot { max-height: 680px; }
+.ot-device { width: min(100%, 980px); margin: 0 auto; }
