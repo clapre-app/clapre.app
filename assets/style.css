@@ -644,6 +644,3 @@ footer .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; g
 /* 12/23 Opentence App Store 단추 */
 .ot-cta { justify-content: flex-start; margin: 22px 0 14px; }
 .ot-cta .btn-primary { background: var(--ot-ink); color: #fff; }
-
-.rank { margin-top: 14px; }
-.rank span { display: inline-block; padding: 7px 14px; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); color: var(--ink); font-size: 13.5px; font-weight: 600; letter-spacing: .01em; }
